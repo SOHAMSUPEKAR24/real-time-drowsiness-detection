@@ -185,15 +185,14 @@ Convert into a GUI application (Tkinter/Streamlit)
 Soham Supekar
 📧 sohamsupekar24@gmail.com
 
-🔗 LinkedIn: (add your link here)
-🔗 GitHub: (add your link here)
+🔗 LinkedIn: https://www.linkedin.com/in/sohamsupekar24/
 
 ⭐ If you liked this project, consider giving it a star!
 
 
 ---
 
-# ✅ 4) requirements.txt (based on your code)
+# ✅ 4) requirements.txt
 
 Create / replace your `requirements.txt` with this:
 
