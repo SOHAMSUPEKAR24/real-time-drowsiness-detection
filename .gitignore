@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+deepface_env/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Node (if you keep package.json)
+node_modules/
+
+# Large model files (optional - uncomment if you don't want to upload them)
+# *.caffemodel
+# *.pb
+# *.dat
