@@ -1,5 +1,5 @@
 # real-time-drowsiness-detection
-eal-time Driver Monitoring System using OpenCV + Dlib + PyTorch/Caffe DNN for Drowsiness Detection with Age &amp; Gender prediction, alarm alerts, and Raspberry Pi automation.
+Real-time Driver Monitoring System using OpenCV + Dlib + PyTorch/Caffe DNN for Drowsiness Detection with Age &amp; Gender prediction, alarm alerts, and Raspberry Pi automation.
 # 🚗 Smart Driver Monitoring System  
 ### (Drowsiness Detection + Age & Gender Prediction + Alarm + Raspberry Pi Integration)
 
